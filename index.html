@@ -1,0 +1,337 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Horizons Autonomous Drone Hackathon 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Tech and clean fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <!-- Replace src with your actual logo path -->
+        <img src="horizonslogo.png" alt="Horizons Hackathon Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">Horizons</span>
+          <span class="brand-tagline">Stanford Student Robotics</span>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#drones">Drones</a>
+        <a href="#sponsors">Sponsors</a>
+        <a href="#updates" class="nav-highlight">Stay Updated</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+  <section class="hero">
+  <!-- Background video -->
+  <div class="hero-video-wrapper">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <!-- Replace with your own video file -->
+      <source src="media/drone.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-gradient-overlay"></div>
+  </div>
+
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <p class="eyebrow">Coming in 2026</p>
+      <h1>
+        Shaping the future of
+        <span class="hero-focus">AUTONOMOUS FLIGHT</span>
+      </h1>
+      <p class="hero-subtitle">
+        Horizons is a high tech hackathon for engineers and researchers building the next generation of autonomous drone systems, from perception and planning to swarm coordination.
+      </p>
+
+      <div class="hero-meta">
+        <div class="meta-item">
+          <span class="meta-label">Focus</span>
+          <span class="meta-value">Autonomous drones</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Edition</span>
+          <span class="meta-value">2026, first release</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Mode</span>
+          <span class="meta-value">In person</span>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#updates" class="btn btn-primary">Get notified</a>
+        <a href="#about" class="btn btn-ghost">Learn more</a>
+      </div>
+
+      <div class="hero-countdown">
+        <div class="pill-label">Launch timeline</div>
+        <div class="pill-values">
+          <span class="pill-number">2026</span>
+          <span class="pill-text">First Horizons cohort</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-card main-drone-card">
+        <div class="card-header">
+          <span class="card-title">Autonomous mission</span>
+          <span class="card-status">Simulated flight path</span>
+        </div>
+        <div class="card-image-frame">
+          <!-- Example stock image, replace if needed -->
+          <img src="image.png" alt="Futuristic drone in flight">
+        </div>
+        <div class="card-footer">
+          <div class="card-metric">
+            <span class="metric-label">Waypoint accuracy</span>
+            <span class="metric-value">0.12 m R M S</span>
+          </div>
+          <div class="card-metric">
+            <span class="metric-label">Flight time</span>
+            <span class="metric-value">16 min test run</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card secondary-card">
+        <span class="secondary-label">Tracks</span>
+        <ul class="secondary-list">
+          <li>Perception and mapping</li>
+          <li>Navigation and control</li>
+          <li>Coordination and swarms</li>
+          <li>Safety, testing, and simulation</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- About -->
+    <section id="about" class="section section-alt">
+      <div class="container section-inner split">
+        <div class="section-copy">
+          <h2>About Horizons</h2>
+          <p>
+            Horizons is a focused hackathon dedicated to autonomous drone systems. Participants work on intelligent flight stacks, onboard perception, robust control, and integrated mission design, all in a professional environment.
+          </p>
+          <p>
+            The event is designed for engineers, students, and researchers who want deep technical collaboration, clear problem statements, and access to real hardware and simulation.
+          </p>
+        </div>
+        <div class="section-grid">
+          <div class="info-card">
+            <span class="info-label">Participants</span>
+            <span class="info-value">Stanford Student Robotics</span>
+            <p class="info-text">
+              Club at Stanford University focused on robotics research and development.
+            </p>
+          </div>
+          <div class="info-card">
+            <span class="info-label">Challenges</span>
+            <span class="info-value">Realistic scenarios</span>
+            <p class="info-text">
+              Complex missions that mirror real deployment, such as search and inspection and logistics.
+            </p>
+          </div>
+          <div class="info-card">
+            <span class="info-label">Environment</span>
+            <span class="info-value">High fidelity labs</span>
+            <p class="info-text">
+              Access to test cages, motion capture, and simulation environments for safe iteration.
+            </p>
+          </div>
+          <div class="info-card">
+            <span class="info-label">Outcomes</span>
+            <span class="info-value">Production ready ideas</span>
+            <p class="info-text">
+              Teams leave with robust prototypes, clear documentation, and potential collaborations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Timeline -->
+    <section id="experience" class="section">
+      <div class="container section-inner">
+        <div class="section-header">
+          <h2>The Horizons experience</h2>
+          <p>
+            From technical briefings to final flight demos, Horizons is structured as a rigorous, end to end autonomous systems sprint.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Deep dive briefings</h3>
+              <p>
+                Detailed introductions to hardware platforms, simulation stacks, and evaluation metrics, supported by technical mentors.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Design and architecture</h3>
+              <p>
+                Teams define autonomy pipelines, from perception through planning and control, with clear interfaces and safety layers.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Integration and testing</h3>
+              <p>
+                Iteration in simulation and controlled flight spaces, with support for telemetry logging and performance analysis.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>Final flight demonstrations</h3>
+              <p>
+                Public demos, structured evaluation, and technical reviews with industry and research partners.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Drone imagery -->
+    <section id="drones" class="section section-alt">
+      <div class="container section-inner">
+        <div class="section-header with-pill">
+          <div>
+            <h2>Autonomous drone lab</h2>
+            <p>
+              Visual snapshots of the environments and scenarios that Horizons teams will encounter.
+            </p>
+          </div>
+          <div class="section-pill">
+            <span class="pill-label">Focus</span>
+            <span class="pill-value">Perception, planning, robustness</span>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery-item large">
+            <img src="image.png">
+            <figcaption>High agility quadrotor platforms, ready for complex trajectories.</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="image.png" alt="Drone flying above a field used for mapping and inspection">
+            <figcaption>Outdoor mapping missions with high resolution sensing.</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="image.png" alt="Engineer configuring a drone in a lab environment">
+            <figcaption>Careful configuration for safe and repeatable experiments.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsors -->
+    <section id="sponsors" class="section sponsors-section">
+      <div class="container section-inner">
+        <div class="section-header">
+          <h2>Sponsors and partners</h2>
+          <p>
+            Horizons partners with organizations that care about rigorous engineering, responsible autonomy, and real world deployment.
+          </p>
+        </div>
+
+        <div class="sponsor-grid">
+          <div class="sponsor-card placeholder">
+            <span class="sponsor-label">Lead sponsor</span>
+            <span class="sponsor-placeholder">Your logo here</span>
+          </div>
+          <div class="sponsor-card placeholder">
+            <span class="sponsor-label">Platform partner</span>
+            <span class="sponsor-placeholder">Your logo here</span>
+          </div>
+          <div class="sponsor-card placeholder">
+            <span class="sponsor-label">Research partner</span>
+            <span class="sponsor-placeholder">Your logo here</span>
+          </div>
+          <div class="sponsor-card placeholder">
+            <span class="sponsor-label">Community partner</span>
+            <span class="sponsor-placeholder">Your logo here</span>
+          </div>
+        </div>
+
+        <div class="sponsor-cta">
+          <p>
+            Interested in partnering with Horizons for 2026, contact the organizing team for sponsorship options and collaboration details.
+          </p>
+          <a href="#updates" class="btn btn-outline">View sponsor brief</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Updates / Contact -->
+    <section id="updates" class="section section-alt">
+      <div class="container section-inner split">
+        <div class="section-copy">
+          <h2>Stay informed about Horizons 2026</h2>
+          <p>
+            Sign up to receive launch details, application dates, and technical track announcements as soon as they are available.
+          </p>
+        </div>
+
+        <form class="updates-form">
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Alex Rivera">
+          </div>
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+          </div>
+          <div class="form-row">
+            <label for="affiliation">Affiliation</label>
+            <input type="text" id="affiliation" name="affiliation" placeholder="University, lab, or company">
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            Join the Horizons 2026 list
+          </button>
+          <p class="form-note">
+            No spam, only information about the Horizons autonomous drone hackathon.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">Horizons</span>
+      <span class="footer-meta">Stanford Student Robotics, 2026</span>
+      <span class="footer-meta">All rights reserved</span>
+    </div>
+  </footer>
+</body>
+</html>
